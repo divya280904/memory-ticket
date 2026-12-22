@@ -1,0 +1,26 @@
+export const Colors = {
+  light: {
+    background: "#F8F7FC",
+    card: "#FFFFFF",
+    text: "#222222",
+    textMuted: "#777777",
+    border: "#EAEAEA",
+    primary: "#6C63FF",
+    primaryLight: "#F4F2FF",
+    icon: "#111111",
+    tabIconDefault: "#CCCCCC",
+    tabIconSelected: "#6C63FF",
+  },
+  dark: {
+    background: "#0F0F13",
+    card: "#1E1E24",
+    text: "#FFFFFF",
+    textMuted: "#A0A0A0",
+    border: "#333333",
+    primary: "#8D70FF",
+    primaryLight: "#2C254A",
+    icon: "#FFFFFF",
+    tabIconDefault: "#555555",
+    tabIconSelected: "#8D70FF",
+  },
+};
